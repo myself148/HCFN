@@ -1,4 +1,4 @@
-# HCSA-YOLO
+# HCFN
 
 Official implementation of **A Hierarchical Context-Fusion and Synergistic Alignment Network for Small Object Detection**.
 
